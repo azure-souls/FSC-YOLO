@@ -1,0 +1,19 @@
+
+train: E:/simulation_dataset/yolo_dataset/images/train  # 加上你仿真的训练集路径
+val: E:/true_world/yolo_dataset/images/val
+
+# 类别总数
+nc: 10
+
+# 类别名称 (必须和刚才 Python 脚本里的顺序一模一样)
+names: 
+  0: road_curb
+  1: inner_curb
+  2: pedestrian
+  3: pole
+  4: motor
+  5: car
+  6: zebra_crossing
+  7: bus_station
+  8: trash_can
+  9: tree

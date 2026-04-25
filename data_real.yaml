@@ -1,0 +1,17 @@
+
+train: E:/true_world/yolo_dataset/images/train
+val: E:/true_world/yolo_dataset/images/val
+
+nc: 10
+
+names: 
+  0: road_curb
+  1: inner_curb
+  2: pedestrian
+  3: pole
+  4: motor
+  5: car
+  6: zebra_crossing
+  7: bus_station
+  8: trash_can
+  9: tree
